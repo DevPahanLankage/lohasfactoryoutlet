@@ -1,0 +1,231 @@
+.management {
+  display: grid;
+  gap: 1.4rem;
+}
+.management h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.management p {
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: #57534e;
+}
+.management-feedback {
+  min-height: 1.5rem;
+  font-weight: 500;
+}
+.management-toolbar {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.management-layout {
+  display: grid;
+  grid-template-columns: minmax(230px, 0.6fr) minmax(0, 1.5fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+.management-list {
+  display: grid;
+  gap: 1rem;
+}
+.management-list .admin-card {
+  display: grid;
+  gap: 1rem;
+}
+.management-editor {
+  min-width: 0;
+}
+.management-form {
+  display: grid;
+  gap: 1.1rem;
+  margin-top: 1rem;
+}
+.management-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.management-field {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+  font-size: 0.875rem;
+  color: #292a28;
+}
+.management-field input,
+.management-field select,
+.management-field textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #a8a29e;
+  border-radius: 4px;
+  padding: 0.7rem;
+  background: #fff;
+  color: #292a28;
+}
+.management-field input:focus-visible,
+.management-field select:focus-visible,
+.management-field textarea:focus-visible {
+  outline: 2px solid #3d513e;
+  outline-offset: 2px;
+}
+.management-check {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+}
+.management-check input,
+.management-choices input {
+  width: 18px !important;
+  height: 18px;
+  flex: none;
+}
+.management-choices {
+  border: 1px solid #d6d3d1;
+  padding: 1rem;
+  max-height: 240px;
+  overflow: auto;
+  display: grid;
+  gap: 0.65rem;
+}
+.management-choices legend {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.management-choices label {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  font-size: 0.875rem;
+}
+.management-preview {
+  background: #f5f3ed;
+  border: 1px solid #d6d3d1;
+  padding: 1.3rem;
+  display: grid;
+  gap: 0.7rem;
+  overflow-wrap: anywhere;
+}
+.management-preview h3 {
+  font:
+    1.8rem Georgia,
+    serif;
+}
+.management-preview img {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+}
+.management-close {
+  text-decoration: underline;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+.management-hours {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+.management button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.store-copy {
+  white-space: pre-line;
+}
+.store-offers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.offer-card {
+  border: 1px solid #cec7bb;
+  padding: 2rem;
+}
+.offer-card h2 {
+  font-size: 1.8rem;
+}
+.offer-card code {
+  display: inline-block;
+  border: 1px dashed #888375;
+  padding: 0.6rem 1rem;
+  margin: 1rem 0;
+  font-size: 1rem;
+}
+.account-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  gap: 3rem;
+}
+.account-profile {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+.account-profile input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #aaa497;
+  background: transparent;
+}
+.account-orders {
+  display: grid;
+  gap: 1rem;
+}
+.account-order {
+  border-top: 1px solid #cfc7b9;
+  padding: 1.3rem 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.account-order a {
+  text-decoration: underline;
+}
+.account-toolbar {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin: 1.5rem 0;
+}
+.opening-hours {
+  display: grid;
+  gap: 0.4rem;
+}
+.opening-hours div {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+}
+.account-pagination {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+@media (max-width: 900px) {
+  .management-layout,
+  .account-grid {
+    grid-template-columns: 1fr;
+  }
+  .management-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .management-fields,
+  .management-list,
+  .store-offers {
+    grid-template-columns: 1fr;
+  }
+  .management-hours {
+    grid-template-columns: 1fr 1fr;
+  }
+  .management-hours > .management-field:first-child {
+    grid-column: 1/-1;
+  }
+}

@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #174437;
+  --color-ink: #16231e;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f7faf8;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+:focus-visible {
+  outline: 3px solid #217e61;
+  outline-offset: 4px;
+}
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.admin-app {
+  --color-brand: #293e31;
+}
+.admin-app input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+.admin-app select,
+.admin-app textarea {
+  width: 100%;
+  border: 1px solid #d6d3ce;
+  border-radius: 0.45rem;
+  background: #fff;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.875rem;
+  color: #292a28;
+}
+.admin-app input[type="checkbox"] {
+  accent-color: #293e31;
+  width: 1rem;
+  height: 1rem;
+}
+.admin-app label {
+  font-size: 0.875rem;
+}
+.admin-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  padding: 0.7rem 1rem;
+  background: #293e31;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.admin-button:hover {
+  background: #1e3025;
+}
+.admin-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.admin-secondary {
+  background: #fff;
+  color: #383d36;
+  border-color: #d6d3ce;
+}
+.admin-secondary:hover {
+  background: #f4f3ef;
+}
+.admin-card {
+  border: 1px solid #e5e2dc;
+  border-radius: 0.75rem;
+  background: #fff;
+  padding: 1.5rem;
+}
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+.admin-table th {
+  position: relative;
+  padding: 0.9rem 1rem;
+  background: #fafaf8;
+  border-bottom: 1px solid #e5e2dc;
+  color: #77796f;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.admin-table td {
+  padding: 1.05rem 1rem;
+  border-bottom: 1px solid #eeece7;
+}
+.admin-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.admin-table tbody tr:hover {
+  background: #fdfdfb;
+}

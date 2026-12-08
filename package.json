@@ -1,0 +1,60 @@
+{
+  "name": "lohas-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "tsx --conditions=react-server --test tests/*.test.ts",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "db": "supabase",
+    "db:types:foundation": "tsx scripts/generate-foundation-types.ts",
+    "env:audit": "tsx scripts/audit-environment.ts",
+    "supabase:inspect": "node --conditions=react-server --import=tsx scripts/inspect-supabase.ts",
+    "supabase:verify-schema": "tsx scripts/verify-remote-schema.ts",
+    "supabase:validate": "node --conditions=react-server --import=tsx scripts/validate-supabase.ts",
+    "db:types:remote": "tsx scripts/generate-remote-types.ts",
+    "admin:grant": "tsx scripts/provision-admin.ts",
+    "test:browser": "playwright test",
+    "storefront:validate": "node --conditions=react-server --import=tsx scripts/validate-storefront.ts",
+    "catalogue:starter-taxonomy": "node --conditions=react-server --import=tsx scripts/initialize-taxonomy.ts",
+    "test:concurrency": "tsx scripts/commerce-concurrency.ts",
+    "commerce:validate": "node --conditions=react-server --import=tsx scripts/validate-commerce.ts",
+    "store:validate": "node --conditions=react-server --import=tsx scripts/validate-store-management.ts"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "1.1.1",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.119.2",
+    "next": "16.4.6",
+    "pdf-lib": "1.17.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "regenerator-runtime": "0.14.1",
+    "server-only": "0.0.1",
+    "sharp": "0.35.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@electric-sql/pglite": "0.5.17",
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "supabase": "3.2.0",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}

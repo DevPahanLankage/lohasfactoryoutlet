@@ -1,0 +1,6 @@
+-- Run manually using the Supabase SQL editor AFTER creating/inviting the admin
+-- through Supabase Auth. Replace the placeholder with that user's real UUID.
+-- Never grant this capability through a browser, signup metadata, or public RPC.
+-- insert into private.admin_users (user_id) values ('<auth-user-uuid>');
+-- To revoke access immediately:
+-- delete from private.admin_users where user_id = '<auth-user-uuid>';

@@ -1,0 +1,1 @@
+-- Intentionally empty. No administrator, products, orders, fees, or credentials are seeded.
